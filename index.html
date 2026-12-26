@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+    </header>
+
+    <main>
+        <section class="task-form">
+            <h2>Add New Task</h2>
+            <form>
+                <label for="taskTitle">Task Title:</label>
+                <input type="text" id="taskTitle" name="taskTitle">
+                <label for="dueDate">Due Date:</label>
+                <input type="date" id="dueDate" name="dueDate">
+
+                <label for="priority">Priority:</label>
+                <select id="priority" name="priority">
+                    <option value="low">Low</option>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-filters">
+            <h2>Task Filters</h2>
+            <button type="button">All</button>
+            <button type="button">Active</button>
+            <button type="button">Completed</button>
+        </section>
+
+        <section class="my-tasks">
+            <h2>My Task</h2>
+            <ul>
+                <li>
+                    <input type="checkbox" id="task1">
+                    <label for="task1">Complete JavaScript Practice</label>
+                    <span class="priority medium">Priority: Medium</span>
+                    <span>Due Date: 2026-12-28</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task2">
+                    <label for="task2">Learn HTML Forms</label>
+                    <span class="priority high">Priority: High</span>
+                    <span>Due Date: 2026-12-27</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+
+                <li>
+                    <input type="checkbox" id="task3">
+                    <label for="task3">Practice CSS</label>
+                    <span class="priority medium">Priority: Medium</span>
+                    <span>Due Date: 2026-12-28</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task4">
+                    <label for="task4">Learn JavaScript</label>
+                    <span class="priority high">Priority: High</span>
+                    <span>Due Date: 2026-12-29</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+
+                <li>
+                    <input type="checkbox" id="task5">
+                    <label for="task5">Read MERN Roadmap</label>
+                    <span class="priority low">Priority: Low</span>
+                    <span>Due Date: 2026-12-30</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>My Daily Task App</p>
+    </footer>
+
+</body>
+
+</html>
