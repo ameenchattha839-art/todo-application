@@ -190,3 +190,17 @@ header {
     border-radius: 10px;
     box-shadow: 0 2px 8px gray;
 }
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .task-filters button {
+        padding: 8px 12px;
+    }
+
+    .my-tasks li {
+        gap: 10px;
+    }
+}
